@@ -1,0 +1,10 @@
+{
+  "compound_patterns": {
+    "noise_triplet": "^\\s*(\\d+(?:[.,]\\d+)?)\\s*/\\s*(\\d+(?:[.,]\\d+)?)\\s*/\\s*(\\d+(?:[.,]\\d+)?)\\s*$",
+    "weight_pair": "^\\s*(\\d+(?:[.,]\\d+)?)\\s*/\\s*(\\d+(?:[.,]\\d+)?)\\s*$"
+  },
+  "decision_thresholds": {
+    "auto_match": 0.9,
+    "ask_user": 0.74
+  }
+}

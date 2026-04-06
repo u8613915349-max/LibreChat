@@ -1,0 +1,282 @@
+{
+  "Ágaprító": {
+    "header_row": 1,
+    "data_start_row": 3,
+    "sku_col": "A",
+    "brand_col": "B",
+    "name_col": "C",
+    "web_col": "AK",
+    "pdf_col": "AL",
+    "skip": false
+  },
+  "Csavarozó": {
+    "header_row": 1,
+    "data_start_row": 3,
+    "sku_col": "A",
+    "brand_col": "B",
+    "name_col": "C",
+    "web_col": null,
+    "pdf_col": null,
+    "skip": true
+  },
+  "Dekopírfűrész": {
+    "header_row": 1,
+    "data_start_row": 3,
+    "sku_col": "A",
+    "brand_col": "B",
+    "name_col": "C",
+    "web_col": "AI",
+    "pdf_col": "AJ",
+    "skip": false
+  },
+  "Festékkeverő": {
+    "header_row": 1,
+    "data_start_row": 3,
+    "sku_col": "A",
+    "brand_col": "B",
+    "name_col": "C",
+    "web_col": null,
+    "pdf_col": null,
+    "skip": true
+  },
+  "Fúrócsavarozó": {
+    "header_row": 1,
+    "data_start_row": 3,
+    "sku_col": "A",
+    "brand_col": "B",
+    "name_col": "C",
+    "web_col": "AH",
+    "pdf_col": "AI",
+    "skip": false
+  },
+  "Fúrókalapács": {
+    "header_row": 1,
+    "data_start_row": 3,
+    "sku_col": "A",
+    "brand_col": "B",
+    "name_col": "C",
+    "web_col": "AP",
+    "pdf_col": "AQ",
+    "skip": false
+  },
+  "Fűkasza": {
+    "header_row": 1,
+    "data_start_row": 3,
+    "sku_col": "A",
+    "brand_col": "B",
+    "name_col": "C",
+    "web_col": "AQ",
+    "pdf_col": "AR",
+    "skip": false
+  },
+  "Fűnyíró": {
+    "header_row": 1,
+    "data_start_row": 3,
+    "sku_col": "A",
+    "brand_col": "B",
+    "name_col": "C",
+    "web_col": "AR",
+    "pdf_col": "AS",
+    "skip": false
+  },
+  "Házi vízmű": {
+    "header_row": 1,
+    "data_start_row": 3,
+    "sku_col": "A",
+    "brand_col": "B",
+    "name_col": "C",
+    "web_col": "AJ",
+    "pdf_col": "AK",
+    "skip": false
+  },
+  "Hegesztő": {
+    "header_row": 1,
+    "data_start_row": 3,
+    "sku_col": "A",
+    "brand_col": "B",
+    "name_col": "C",
+    "web_col": "AE",
+    "pdf_col": "AF",
+    "skip": false
+  },
+  "Hőlégfúvó": {
+    "header_row": 1,
+    "data_start_row": 3,
+    "sku_col": "A",
+    "brand_col": "B",
+    "name_col": "C",
+    "web_col": null,
+    "pdf_col": null,
+    "skip": true
+  },
+  "Kompresszor": {
+    "header_row": 1,
+    "data_start_row": 3,
+    "sku_col": "A",
+    "brand_col": "B",
+    "name_col": "C",
+    "web_col": "AF",
+    "pdf_col": "AG",
+    "skip": false
+  },
+  "Láncélező": {
+    "header_row": 1,
+    "data_start_row": 3,
+    "sku_col": "A",
+    "brand_col": "B",
+    "name_col": "C",
+    "web_col": "AF",
+    "pdf_col": "AG",
+    "skip": false
+  },
+  "Láncfűrész": {
+    "header_row": 1,
+    "data_start_row": 3,
+    "sku_col": "A",
+    "brand_col": "B",
+    "name_col": "C",
+    "web_col": "AZ",
+    "pdf_col": "BA",
+    "skip": false
+  },
+  "Lánc + vezető": {
+    "header_row": 1,
+    "data_start_row": 3,
+    "sku_col": "A",
+    "brand_col": "B",
+    "name_col": "C",
+    "web_col": "AA",
+    "pdf_col": null,
+    "skip": true
+  },
+  "Metszőolló": {
+    "header_row": 1,
+    "data_start_row": 3,
+    "sku_col": "A",
+    "brand_col": "B",
+    "name_col": "C",
+    "web_col": "AF",
+    "pdf_col": "AG",
+    "skip": false
+  },
+  "Mosó": {
+    "header_row": 1,
+    "data_start_row": 3,
+    "sku_col": "A",
+    "brand_col": "B",
+    "name_col": "C",
+    "web_col": null,
+    "pdf_col": null,
+    "skip": true
+  },
+  "Lombfúvó": {
+    "header_row": 1,
+    "data_start_row": 3,
+    "sku_col": "A",
+    "brand_col": "B",
+    "name_col": "C",
+    "web_col": "AF",
+    "pdf_col": "AG",
+    "skip": false
+  },
+  "Lombszívó": {
+    "header_row": 1,
+    "data_start_row": 3,
+    "sku_col": "A",
+    "brand_col": "B",
+    "name_col": "C",
+    "web_col": "AG",
+    "pdf_col": "AH",
+    "skip": false
+  },
+  "Nagygépek": {
+    "header_row": 1,
+    "data_start_row": 3,
+    "sku_col": "A",
+    "brand_col": "B",
+    "name_col": "C",
+    "web_col": null,
+    "pdf_col": null,
+    "skip": true
+  },
+  "Permetező": {
+    "header_row": 1,
+    "data_start_row": 3,
+    "sku_col": "A",
+    "brand_col": "B",
+    "name_col": "C",
+    "web_col": "AE",
+    "pdf_col": "AF",
+    "skip": false
+  },
+  "Sarokcsiszoló": {
+    "header_row": 1,
+    "data_start_row": 3,
+    "sku_col": "A",
+    "brand_col": "B",
+    "name_col": "C",
+    "web_col": null,
+    "pdf_col": null,
+    "skip": true
+  },
+  "Sövényvágó": {
+    "header_row": 1,
+    "data_start_row": 3,
+    "sku_col": "A",
+    "brand_col": "B",
+    "name_col": "C",
+    "web_col": "AV",
+    "pdf_col": "AW",
+    "skip": false
+  },
+  "Szalagcsiszoló": {
+    "header_row": 1,
+    "data_start_row": 3,
+    "sku_col": "A",
+    "brand_col": "B",
+    "name_col": "C",
+    "web_col": "AE",
+    "pdf_col": "AF",
+    "skip": false
+  },
+  "Szegélynyíró": {
+    "header_row": 1,
+    "data_start_row": 3,
+    "sku_col": "A",
+    "brand_col": "B",
+    "name_col": "C",
+    "web_col": "AH",
+    "pdf_col": "AI",
+    "skip": false
+  },
+  "Szivattyú": {
+    "header_row": 1,
+    "data_start_row": 3,
+    "sku_col": "A",
+    "brand_col": "B",
+    "name_col": "C",
+    "web_col": "AQ",
+    "pdf_col": "AR",
+    "skip": false
+  },
+  "Orrfűrész": {
+    "header_row": 1,
+    "data_start_row": 3,
+    "sku_col": "A",
+    "brand_col": "B",
+    "name_col": "C",
+    "web_col": null,
+    "pdf_col": null,
+    "skip": true
+  },
+  "Termék adattáblázat": {
+    "header_row": 1,
+    "data_start_row": 3,
+    "sku_col": "A",
+    "brand_col": "B",
+    "name_col": "C",
+    "web_col": null,
+    "pdf_col": null,
+    "skip": true
+  }
+}
